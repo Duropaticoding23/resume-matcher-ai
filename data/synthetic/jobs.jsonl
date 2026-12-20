@@ -1,0 +1,60 @@
+{"created_at": "2026-03-16T07:58:21Z", "job_id": "J001", "preferred_skills": ["AWS", "Git", "Python", "scikit-learn"], "required_skills": ["Communication", "Project Management"], "title": "Engineering Manager"}
+{"created_at": "2026-03-27T17:55:11Z", "job_id": "J002", "preferred_skills": ["Comms", "T-SQL", "scikit-learn"], "required_skills": ["Excel", "PANDAS"], "title": "Data Analyst"}
+{"created_at": "2026-04-06T06:43:55Z", "job_id": "J003", "preferred_skills": ["Amazon Web Services", "Django", "Docker", "FastAPI", "Kubernetes"], "required_skills": ["Machine Learning", "Python"], "title": "Junior ML Engineer"}
+{"created_at": "2026-02-26T07:18:19Z", "job_id": "J004", "preferred_skills": ["AWS", "Docker", "Go", "PostgreSQL", "Python"], "required_skills": ["Git", "Java", "SQL"], "title": "Senior Java Developer"}
+{"created_at": "2026-02-07T11:52:38Z", "job_id": "J005", "preferred_skills": ["AWS", "Go", "SQL"], "required_skills": ["Machine Learning", "Python"], "title": "Data Scientist"}
+{"created_at": "2026-04-15T04:33:26Z", "job_id": "J006", "preferred_skills": ["AWS", "Django", "Dockerfile", "FastAPI", "TypeScript"], "required_skills": ["Git", "SQL"], "title": "Lead Backend Engineer"}
+{"created_at": "2026-01-19T21:24:52Z", "job_id": "J007", "preferred_skills": ["postgres", "PyTorch", "React"], "required_skills": ["JavaScript", "SQL"], "title": "Lead Full Stack Developer"}
+{"created_at": "2026-05-13T20:04:58Z", "job_id": "J008", "preferred_skills": ["AWS", "Docker", "Linux", "Node.js"], "required_skills": ["git", "Java"], "title": "Lead Java Developer"}
+{"created_at": "2026-04-24T00:15:01Z", "job_id": "J009", "preferred_skills": ["Amazon Web Services", "Django", "JavaScript"], "required_skills": ["communication skills", "Proj. Mgmt"], "title": "Lead Engineering Manager"}
+{"created_at": "2026-03-22T00:12:18Z", "job_id": "J010", "preferred_skills": ["AWS", "DJANGO", "Docker", "Postgres", "Python"], "required_skills": ["Git", "SQL"], "title": "Backend Engineer"}
+{"created_at": "2026-05-01T04:22:50Z", "job_id": "J011", "preferred_skills": ["Git", "PyTorch", "SQL"], "required_skills": ["Pandas", "Python"], "title": "Data Scientist"}
+{"created_at": "2026-02-25T08:29:49Z", "job_id": "J012", "preferred_skills": ["Go", "JavaScript", "K8s"], "required_skills": ["Docker", "Linux"], "title": "Lead DevOps Engineer"}
+{"created_at": "2026-01-20T01:00:43Z", "job_id": "J013", "preferred_skills": ["JavaScript", "Node.js", "Pytorch ", "SQL", "scikit-learn"], "required_skills": ["Machine Learning", "pandas", "Python"], "title": "Senior Data Scientist"}
+{"created_at": "2026-02-09T06:22:15Z", "job_id": "J014", "preferred_skills": ["PyTorch", "sql", "TypeScript", "scikit-learn"], "required_skills": ["Machine-Learning", "Python"], "title": "Senior Data Scientist"}
+{"created_at": "2026-05-04T21:17:30Z", "job_id": "J015", "preferred_skills": ["golang", "Kubernetes", "React"], "required_skills": ["Git", "LINUX"], "title": "DevOps Engineer"}
+{"created_at": "2026-03-26T07:44:44Z", "job_id": "J016", "preferred_skills": ["git ", "Pandas", "Pytorch "], "required_skills": ["Communication", "Project Management"], "title": "Engineering Manager"}
+{"created_at": "2026-05-27T05:36:03Z", "job_id": "J017", "preferred_skills": ["Git", "JavaScript", "Linux ", "Python3"], "required_skills": ["Communication", "Project Management"], "title": "Engineering Manager"}
+{"created_at": "2026-05-26T02:36:30Z", "job_id": "J018", "preferred_skills": ["AWS", "Docker"], "required_skills": ["Python", "SQL"], "title": "Senior Backend Engineer"}
+{"created_at": "2026-05-16T13:10:19Z", "job_id": "J019", "preferred_skills": ["AWS", "Git", "Go", "Sql "], "required_skills": ["Communication", "Project Management"], "title": "Junior Engineering Manager"}
+{"created_at": "2026-01-27T21:01:04Z", "job_id": "J020", "preferred_skills": ["Amazon Web Services", "GitHub", "JavaScript", "Pandas", "Python"], "required_skills": ["Communication", "Project Management"], "title": "Lead Engineering Manager"}
+{"created_at": "2026-04-13T06:31:07Z", "job_id": "J021", "preferred_skills": ["AWS", "Django ", "PostgreSQL", "Python"], "required_skills": ["Docker", "Git"], "title": "DevOps Engineer"}
+{"created_at": "2026-04-12T02:34:48Z", "job_id": "J022", "preferred_skills": ["postgres", "TypeScript", "scikit-learn"], "required_skills": ["Git", "JavaScript", "ReactJS"], "title": "Senior Frontend Engineer"}
+{"created_at": "2026-04-13T22:45:13Z", "job_id": "J023", "preferred_skills": ["AWS", "C++", "Django", "Docker", "Machine Learning", "PostgreSQL"], "required_skills": ["git", "Python", "SQL"], "title": "Backend Engineer"}
+{"created_at": "2026-02-25T09:20:43Z", "job_id": "J024", "preferred_skills": ["Kubernetes", "python", "SQL"], "required_skills": ["C++", "Git", "LINUX"], "title": "Senior Systems Engineer"}
+{"created_at": "2026-02-01T13:45:35Z", "job_id": "J025", "preferred_skills": ["Docker", "Node.js", "PostgresSQL", "TypeScript"], "required_skills": ["JavaScript", "SQL"], "title": "Full Stack Developer"}
+{"created_at": "2026-05-10T11:55:19Z", "job_id": "J026", "preferred_skills": ["golang", "PyTorch", "Python", "React"], "required_skills": ["cpp", "Linux"], "title": "Systems Engineer"}
+{"created_at": "2026-02-07T21:27:49Z", "job_id": "J027", "preferred_skills": ["Docker", "React"], "required_skills": ["Javascript", "Node.js", "SQL"], "title": "Lead Full Stack Developer"}
+{"created_at": "2026-03-25T00:56:56Z", "job_id": "J028", "preferred_skills": ["AWS", "GIT", "Python", "TypeScript"], "required_skills": ["communication skills", "Project Management"], "title": "Lead Engineering Manager"}
+{"created_at": "2026-04-13T00:04:49Z", "job_id": "J029", "preferred_skills": ["AWS", "C++", "Go", "K8s", "Python"], "required_skills": ["Docker", "git ", "Linux"], "title": "Senior DevOps Engineer"}
+{"created_at": "2026-01-06T05:05:00Z", "job_id": "J030", "preferred_skills": ["AWS", "Go", "Kubernetes", "Python"], "required_skills": ["Dockerfile", "git ", "LINUX"], "title": "Junior DevOps Engineer"}
+{"created_at": "2026-05-15T19:24:59Z", "job_id": "J031", "preferred_skills": ["AWS", "Docker", "FastAPI", "Linux", "PostgresSQL"], "required_skills": ["GIT", "Python", "SQL"], "title": "Backend Engineer"}
+{"created_at": "2026-03-23T11:04:37Z", "job_id": "J032", "preferred_skills": ["Django", "nodejs"], "required_skills": ["JavaScript", "React"], "title": "Frontend Engineer"}
+{"created_at": "2026-05-14T02:23:57Z", "job_id": "J033", "preferred_skills": ["AWS", "SQL"], "required_skills": ["Docker", "Git", "Linux"], "title": "Junior DevOps Engineer"}
+{"created_at": "2026-04-13T01:43:10Z", "job_id": "J034", "preferred_skills": ["AWS", "Go", "Pandas", "Python"], "required_skills": ["Docker", "git", "linux"], "title": "Junior DevOps Engineer"}
+{"created_at": "2026-04-27T01:14:40Z", "job_id": "J035", "preferred_skills": ["Go", "Node.js", "TypeScript"], "required_skills": ["Git", "Linux"], "title": "Lead Systems Engineer"}
+{"created_at": "2026-05-29T03:56:53Z", "job_id": "J036", "preferred_skills": ["Go", "Node.js", "Python"], "required_skills": ["Git", "linux"], "title": "Systems Engineer"}
+{"created_at": "2026-05-10T15:10:41Z", "job_id": "J037", "preferred_skills": ["JavaScript", "PostgreSQL", "TS"], "required_skills": ["Git", "React"], "title": "Junior Frontend Engineer"}
+{"created_at": "2026-01-14T06:28:25Z", "job_id": "J038", "preferred_skills": ["Django", "docker", "PostgreSQL"], "required_skills": ["GIT", "Python"], "title": "Junior Backend Engineer"}
+{"created_at": "2026-05-16T13:32:06Z", "job_id": "J039", "preferred_skills": ["AWS", "PostgreSQL", "TypeScript"], "required_skills": ["Git", "javascript"], "title": "Lead Frontend Engineer"}
+{"created_at": "2026-03-12T03:32:56Z", "job_id": "J040", "preferred_skills": ["C++", "Git", "Go", "Python"], "required_skills": ["Communication", "Project Management"], "title": "Engineering Manager"}
+{"created_at": "2026-01-03T11:35:10Z", "job_id": "J041", "preferred_skills": ["AWS", "Docker", "FastAPI", "Kubernetes", "Node.js"], "required_skills": ["torch", "PYTHON"], "title": "Lead ML Engineer"}
+{"created_at": "2026-01-24T20:06:47Z", "job_id": "J042", "preferred_skills": ["AWS", "Docker", "Go", "React"], "required_skills": ["Git", "Java", "Sql "], "title": "Junior Java Developer"}
+{"created_at": "2026-04-07T17:28:36Z", "job_id": "J043", "preferred_skills": ["C++", "pytorch", "SQL", "scikit-learn"], "required_skills": ["Machine Learning", "PANDAS", "python "], "title": "Senior Data Scientist"}
+{"created_at": "2026-01-24T03:12:18Z", "job_id": "J044", "preferred_skills": ["AWS", "Django", "Docker", "FastAPI", "PostgreSQL"], "required_skills": ["git ", "Python", "Sql "], "title": "Backend Engineer"}
+{"created_at": "2026-05-14T02:04:30Z", "job_id": "J045", "preferred_skills": ["Communication", "js ", "Linux"], "required_skills": ["Excel", "PANDAS", "T-SQL"], "title": "Senior Data Analyst"}
+{"created_at": "2026-05-25T02:14:12Z", "job_id": "J046", "preferred_skills": ["Docker", "Go", "K8s", "Python"], "required_skills": ["C++", "Git", "Linux"], "title": "Lead Systems Engineer"}
+{"created_at": "2026-01-04T19:51:52Z", "job_id": "J047", "preferred_skills": ["AWS", "C++", "GIT", "machine learning"], "required_skills": ["communication", "PM "], "title": "Junior Engineering Manager"}
+{"created_at": "2026-04-05T19:54:58Z", "job_id": "J048", "preferred_skills": ["Django", "Go", "Pandas", "Python"], "required_skills": ["Git", "Linux"], "title": "Systems Engineer"}
+{"created_at": "2026-02-27T17:36:46Z", "job_id": "J049", "preferred_skills": ["AWS", "Node.js", "TypeScript"], "required_skills": ["Git", "JavaScript", "React"], "title": "Frontend Engineer"}
+{"created_at": "2026-02-18T18:58:43Z", "job_id": "J050", "preferred_skills": ["Amazon Web Services", "Django", "JAVA", "PYTHON"], "required_skills": ["Communication", "Project Management"], "title": "Senior Engineering Manager"}
+{"created_at": "2026-04-20T22:17:37Z", "job_id": "J051", "preferred_skills": ["Git", "Linux", "PANDAS"], "required_skills": ["Communication", "Project Management"], "title": "Lead Engineering Manager"}
+{"created_at": "2026-05-06T10:46:37Z", "job_id": "J052", "preferred_skills": ["AWS", "Docker", "PostgreSQL", "ReactJS"], "required_skills": ["Git", "SQL"], "title": "Lead Backend Engineer"}
+{"created_at": "2026-03-23T22:45:06Z", "job_id": "J053", "preferred_skills": ["PostgreSQL", "React"], "required_skills": ["JavaScript", "Node.js"], "title": "Full Stack Developer"}
+{"created_at": "2026-03-21T00:47:21Z", "job_id": "J054", "preferred_skills": ["Django", "FastAPI", "Kubernetes", "PostgreSQL"], "required_skills": ["Python", "SQL"], "title": "Backend Engineer"}
+{"created_at": "2026-05-26T07:40:36Z", "job_id": "J055", "preferred_skills": ["Django", "Node.js", "Python"], "required_skills": ["Docker", "GitHub", "LINUX"], "title": "Junior DevOps Engineer"}
+{"created_at": "2026-03-24T06:57:50Z", "job_id": "J056", "preferred_skills": ["PostgreSQL", "PyTorch", "SQL"], "required_skills": ["Pandas", "Python"], "title": "Senior Data Scientist"}
+{"created_at": "2026-05-15T02:48:48Z", "job_id": "J057", "preferred_skills": ["AWS", "C++"], "required_skills": ["Git", "Java", "SQL"], "title": "Java Developer"}
+{"created_at": "2026-03-27T05:10:11Z", "job_id": "J058", "preferred_skills": ["Docker", "FastAPI", "PyTorch", "sklearn"], "required_skills": ["Machine Learning", "Pandas", "Python"], "title": "Data Scientist"}
+{"created_at": "2026-03-30T00:21:10Z", "job_id": "J059", "preferred_skills": ["AWS", "Go", "Kubernetes", "PyTorch", "Python"], "required_skills": ["Docker", "Linux"], "title": "Senior DevOps Engineer"}
+{"created_at": "2026-05-14T03:50:32Z", "job_id": "J060", "preferred_skills": ["aws", "linux", "React"], "required_skills": ["GIT", "SQL"], "title": "Junior Backend Engineer"}
