@@ -102,3 +102,14 @@ def extract_skills(text: str | None) -> dict:
     empty lists; any other non-str input raises TypeError.
     """
     return _default_normalizer().extract(text)
+
+
+def known_skill_ids() -> frozenset[str]:
+    """Canonical skill ids present in the loaded taxonomy."""
+    return frozenset(_default_normalizer().taxonomy)
+
+
+def contains_term(term: str, text: str) -> bool:
+    """True if `term` appears in `text` as a whole token (same boundaries as extract_skills)."""
+    pattern = _BEFORE + _alias_regex(" ".join(term.lower().split())) + _AFTER
+    return re.search(pattern, text or "", flags=re.IGNORECASE) is not None

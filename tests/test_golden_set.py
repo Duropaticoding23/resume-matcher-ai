@@ -1,4 +1,4 @@
-import json
+﻿import json
 import shutil
 from collections import Counter
 from pathlib import Path
@@ -93,3 +93,12 @@ def test_hybrid_beats_keyword_baseline_on_golden_set():
     allj = t["All 12 jobs"]
     assert allj["hybrid_ndcg10"] > allj["baseline_ndcg10"]
     assert allj["hybrid_p5"] >= allj["baseline_p5"]
+
+
+def test_checksum_ignores_windows_line_endings(tmp_path):
+    copy = tmp_path / "g"
+    shutil.copytree(GOLDEN, copy)
+    for f in copy.glob("*.jsonl"):
+        f.write_bytes(f.read_bytes().replace(b"\r\n", b"\n").replace(b"\n", b"\r\n"))
+    verify_manifest(copy)  # CRLF checkout must not break the frozen-file check
+
