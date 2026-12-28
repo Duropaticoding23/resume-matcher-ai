@@ -1,0 +1,18 @@
+{
+  "holdout_jobs": [
+    "GJ02",
+    "GJ05",
+    "GJ08",
+    "GJ11"
+  ],
+  "jobs": 12,
+  "name": "golden_v1",
+  "pairs": 120,
+  "rubric_version": "1.0",
+  "seed": 42,
+  "sha256": {
+    "candidates.jsonl": "e0a0c2d45c06974aa22387ecd3da926bcbb105dd5ed20a3c1665876596f823a2",
+    "jobs.jsonl": "e6bf4cb9b0aa254096e8e24e050fd9a084e79d18684bd34ed1110cbfe09b457e",
+    "labels.jsonl": "9d53af9efe82c8a6774fb2ceb96b452f0d1491846c18bb8e4f2df1c7c7cb7db5"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "model_version": "hybrid-0.1.0",
+  "weights": {
+    "mandatory": 0.55,
+    "preferred": 0.20,
+    "text_similarity": 0.15,
+    "experience": 0.10
+  },
+  "guardrail": {
+    "min_mandatory_coverage": 0.50,
+    "score_cap": 55.0
+  },
+  "score_scale": 100.0,
+  "sibling_credit": 0.5,
+  "sibling_groups": [
+    ["flask", "django", "fastapi"],
+    ["react", "vue", "angular", "svelte"],
+    ["pytorch", "tensorflow", "keras"],
+    ["mysql", "postgresql", "sqlite"],
+    ["aws", "gcp", "azure"],
+    ["scikit-learn", "xgboost"],
+    ["tableau", "power-bi"]
+  ],
+  "experience": {
+    "cap_years": 8,
+    "above_max_decay_per_year": 0.05,
+    "above_max_floor": 0.8
+  },
+  "text": {
+    "sublinear_tf": true
+  },
+  "empty_preferred_value": 1.0
+}
