@@ -18,7 +18,7 @@ from typing import Iterable
 
 from sklearn.feature_extraction.text import TfidfVectorizer
 
-from matcher.taxonomy.normalizer import extract_skills
+from matcher.taxonomy.normalizer import contains_term, extract_skills, known_skill_ids
 
 DEFAULT_CONFIG_PATH = Path(__file__).resolve().parents[3] / "configs" / "hybrid_config.json"
 COMPONENTS = ("mandatory", "preferred", "text_similarity", "experience")
@@ -148,9 +148,13 @@ class HybridMatcher:
     # ---- public API ------------------------------------------------------
     def score(self, candidate: dict, job: dict) -> dict:
         c = self.config
-        have = set(extract_skills(candidate_text(candidate))["canonical_skills"])
+        text = candidate_text(candidate)
+        have = set(extract_skills(text)["canonical_skills"])
         required = normalize_skill_list(job.get("required_skills"))
         preferred = [s for s in normalize_skill_list(job.get("preferred_skills")) if s not in required]
+        # Skills the taxonomy does not know (e.g. "pytest") can only be matched literally.
+        known = known_skill_ids()
+        have |= {s for s in required + preferred if s not in known and contains_term(s, text)}
 
         m_match, m_related, m_missing, m_credit = self._coverage(required, have, True)
         p_match, _, p_missing, p_credit = self._coverage(preferred, have, False)

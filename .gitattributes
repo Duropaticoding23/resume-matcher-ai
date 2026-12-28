@@ -1,0 +1,4 @@
+# Keep data files byte-identical on every OS so checksums match.
+data/eval/golden_v1/* text eol=lf
+data/synthetic/* text eol=lf
+data/taxonomy.json text eol=lf
