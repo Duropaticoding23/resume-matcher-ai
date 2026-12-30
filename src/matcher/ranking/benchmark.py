@@ -14,12 +14,12 @@ from pathlib import Path
 from matcher.eval.golden import load_golden
 from matcher.eval.metrics import ndcg_at_k, precision_at_k
 from matcher.ranking.baseline import rank_keyword
-from matcher.ranking.hybrid_matcher import HybridMatcher, candidate_text, job_text
+from matcher.ranking.hybrid_matcher import HybridConfig, HybridMatcher, candidate_text, job_text
 
 GOLDEN_DIR = Path(__file__).resolve().parents[3] / "data" / "eval" / "golden_v1"
 
 
-def evaluate(golden_dir: str | Path = GOLDEN_DIR) -> dict:
+def evaluate(golden_dir: str | Path = GOLDEN_DIR, config: HybridConfig | None = None) -> dict:
     g = load_golden(golden_dir)
     cands = {c["candidate_id"]: c for c in g["candidates"]}
     jobs = {j["job_id"]: j for j in g["jobs"]}
@@ -30,7 +30,7 @@ def evaluate(golden_dir: str | Path = GOLDEN_DIR) -> dict:
     dev_jobs = {r["job_id"] for r in g["labels"] if r["split"] == "dev"}
     corpus = [job_text(jobs[j]) for j in sorted(dev_jobs)]
     corpus += [candidate_text(cands[r["candidate_id"]]) for j in sorted(dev_jobs) for r in by_job[j]]
-    matcher = HybridMatcher().fit(corpus)
+    matcher = HybridMatcher(config).fit(corpus)
 
     per_job = {}
     for jid, rows in sorted(by_job.items()):

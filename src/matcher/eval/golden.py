@@ -233,7 +233,9 @@ def _write(path: Path, rows: list[dict]) -> None:
 
 
 def sha256_file(path: Path) -> str:
-    return hashlib.sha256(Path(path).read_bytes()).hexdigest()
+    """SHA-256 of a file, ignoring line-ending style (Git on Windows may check out CRLF)."""
+    data = Path(path).read_bytes().replace(b"\r\n", b"\n")
+    return hashlib.sha256(data).hexdigest()
 
 
 def write_golden(out_dir: str | Path, seed: int = SEED) -> dict:

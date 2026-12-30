@@ -1,7 +1,7 @@
 """Baseline: plain keyword overlap (no taxonomy, no weights, no experience)."""
 from __future__ import annotations
 
-import re
+from matcher.taxonomy.normalizer import contains_term
 
 # typical surface form a recruiter would type in a keyword search
 SURFACE = {"cpp": "c++", "csharp": "c#", "nodejs": "node.js", "postgresql": "postgresql",
@@ -13,8 +13,7 @@ SURFACE = {"cpp": "c++", "csharp": "c#", "nodejs": "node.js", "postgresql": "pos
 
 
 def _present(term: str, text: str) -> bool:
-    pat = r"(?<![A-Za-z0-9_+#.])" + re.escape(term) + r"(?![A-Za-z0-9_+#])(?!\.[A-Za-z0-9])"
-    return re.search(pat, text, flags=re.IGNORECASE) is not None
+    return contains_term(term, text)
 
 
 def keyword_score(candidate: dict, job: dict) -> float:
