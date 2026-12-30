@@ -1,5 +1,5 @@
 {
-  "model_version": "hybrid-0.1.0",
+  "model_version": "hybrid-v1.0",
   "weights": {
     "mandatory": 0.55,
     "preferred": 0.20,
@@ -28,6 +28,9 @@
   },
   "text": {
     "sublinear_tf": true
+  },
+  "safety": {
+    "sanitize_resume_text": true
   },
   "empty_preferred_value": 1.0
 }

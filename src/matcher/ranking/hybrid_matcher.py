@@ -18,7 +18,9 @@ from typing import Iterable
 
 from sklearn.feature_extraction.text import TfidfVectorizer
 
-from matcher.taxonomy.normalizer import extract_skills
+from matcher.safety.guardrails import strip_for_scoring
+from matcher.safety.protected import scrub_protected
+from matcher.taxonomy.normalizer import contains_term, extract_skills, known_skill_ids
 
 DEFAULT_CONFIG_PATH = Path(__file__).resolve().parents[3] / "configs" / "hybrid_config.json"
 COMPONENTS = ("mandatory", "preferred", "text_similarity", "experience")
@@ -38,6 +40,7 @@ class HybridConfig:
     exp_floor: float
     sublinear_tf: bool
     empty_preferred_value: float
+    sanitize_text: bool = True
 
 
 def load_config(path: str | Path | None = None) -> HybridConfig:
@@ -69,6 +72,7 @@ def load_config(path: str | Path | None = None) -> HybridConfig:
         exp_floor=float(e["above_max_floor"]),
         sublinear_tf=bool(raw["text"]["sublinear_tf"]),
         empty_preferred_value=float(raw["empty_preferred_value"]),
+        sanitize_text=bool(raw.get("safety", {}).get("sanitize_resume_text", True)),
     )
 
 
@@ -115,6 +119,13 @@ class HybridMatcher:
         # rows are L2-normalised, so the dot product is the cosine similarity
         return float(min(1.0, max(0.0, (m[0].multiply(m[1])).sum())))
 
+    def _scoring_text(self, candidate: dict) -> str:
+        """Candidate text as the scorer sees it: injections and PII removed, protected attributes scrubbed."""
+        text = candidate_text(candidate)
+        if self.config.sanitize_text:
+            text = strip_for_scoring(text)
+        return scrub_protected(text, candidate)
+
     # ---- components ------------------------------------------------------
     def _experience(self, years: float, job: dict) -> float:
         lo, hi = job.get("min_years"), job.get("max_years")
@@ -148,15 +159,19 @@ class HybridMatcher:
     # ---- public API ------------------------------------------------------
     def score(self, candidate: dict, job: dict) -> dict:
         c = self.config
-        have = set(extract_skills(candidate_text(candidate))["canonical_skills"])
+        text = self._scoring_text(candidate)
+        have = set(extract_skills(text)["canonical_skills"])
         required = normalize_skill_list(job.get("required_skills"))
         preferred = [s for s in normalize_skill_list(job.get("preferred_skills")) if s not in required]
+        # Skills the taxonomy does not know (e.g. "pytest") can only be matched literally.
+        known = known_skill_ids()
+        have |= {s for s in required + preferred if s not in known and contains_term(s, text)}
 
         m_match, m_related, m_missing, m_credit = self._coverage(required, have, True)
         p_match, _, p_missing, p_credit = self._coverage(preferred, have, False)
         mandatory = m_credit / len(required) if required else 1.0
         preferred_cov = p_credit / len(preferred) if preferred else c.empty_preferred_value
-        text_sim = self._cosine(candidate_text(candidate), job_text(job))
+        text_sim = self._cosine(text, job_text(job))
         experience = self._experience(candidate.get("years_exp", 0), job)
 
         comps = {"mandatory": mandatory, "preferred": preferred_cov,
